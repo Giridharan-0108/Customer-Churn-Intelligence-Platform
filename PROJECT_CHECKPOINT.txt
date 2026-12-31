@@ -1,0 +1,40 @@
+
+PROJECT: Customer Churn Intelligence Platform
+
+COMPLETED:
+1. Data Cleaning and EDA
+2. Model Training and Comparison
+3. Hyperparameter Tuning
+4. Threshold Selection
+5. Class Imbalance Experiments
+6. Model Calibration
+7. SHAP Explainability
+8. Logistic Regression Evaluation
+9. XGBoost Evaluation
+
+MODEL RESULTS:
+Logistic Regression Accuracy: 80.55%
+Logistic Regression ROC-AUC: 0.8421
+
+XGBoost Accuracy: 80.48%
+XGBoost ROC-AUC: 0.8442
+
+FINAL MODEL: best_xgb_val_model
+THRESHOLD: 0.4
+FEATURE COUNT: 19
+
+NEXT PENDING:
+1. Batch Prediction Testing
+2. Model Insights
+3. Retention Insights
+4. GitHub Upload
+5. Deployment
+6. Final Testing and Documentation
+
+MODEL FILES:
+churn_model.pkl
+churn_threshold.pkl
+feature_columns.pkl
+
+BACKUP LOCATION:
+Google Drive / Customer_Churn_Project_Backup

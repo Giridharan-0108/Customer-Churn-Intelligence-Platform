@@ -1,0 +1,4 @@
+Risk_Level,Customer_Count,Average_Churn_Probability,Percentage,Retention_Strategy
+Low Risk,1018,0.13768461,72.249822569198,Loyalty Rewards and Regular Engagement
+Medium Risk,207,0.48889098,14.691270404542228,Feedback Calls and Service Improvement
+High Risk,184,0.7123971,13.058907026259758,Personalized Discounts and Dedicated Support
