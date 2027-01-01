@@ -309,6 +309,8 @@ elif page == "Batch Prediction":
                     st.warning("The uploaded CSV has no customer rows.")
                 else:
                     customer_data = batch_data[feature_columns].copy()
+                    customer_data["TotalCharges"] = pd.to_numeric(
+                    customer_data["TotalCharges"], errors="coerce")
                     probabilities = model.predict_proba(customer_data)[:, 1]
                     results = batch_data.copy()
                     results["Churn_Probability"] = probabilities
